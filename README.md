@@ -19,7 +19,7 @@ I build **modern web solutions** ranging from e-commerce platforms to AI-powered
 ---
 
 ## 📌 Featured Projects
-🔭 **Currently working on:**  
+🔭 **Final Year Project:**  
 - 🛍 **AI-Powered Marketplace Platform (FYP)** – Buyers & Sellers with AI chat assistant, fraud detection & recommendations.  
 
 ✨ **Other Projects:**  
